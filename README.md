@@ -1,6 +1,7 @@
-<h2 align="left">
-A Cairo-based game developer building multiplayer systems, VR tooling, and small playable things that actually feel good to play.
-</h2>
+# Youstina Mitsho
+
+**Junior Gameplay Programmer (Unity, C#, C++)** in Cairo. 1st place, ITI Egypt Game Jam 2026.
+Open to junior and internship roles, on site or remote: youstinamitcho@gmail.com
 
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo" />
@@ -22,8 +23,6 @@ A Cairo-based game developer building multiplayer systems, VR tooling, and small
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo" />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/qt/qt-original.svg" height="30" alt="qt logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="30" alt="godot logo" />
 </div>
 
 <br/>
@@ -42,33 +41,20 @@ A Cairo-based game developer building multiplayer systems, VR tooling, and small
 
 <br/>
 
-<div align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=youstinamitsho&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" style="vertical-align: middle;" alt="Top Langs" />
-  <img width="50" />
-  <img height="165" src="https://yt3.googleusercontent.com/2p66wys9GqxDd9lqc9ecqq_S2IYIZ8THEOLOOrSeXt5_1fYSTcC8jsPwx-28kfl2dGKtTnvmYRk=s160-c-k-c0x00ffffff-no-rj" style="vertical-align: middle;" alt="profile avatar" />
-</div>
-
----
-
-### 🕹️ What I Build
-
-* **Multiplayer Systems:** Network synchronization, server-authoritative logic, and lag-compensated mechanics.
-* **VR Comfort & Interaction:** Head motion stabilization, spatial interfaces, and player comfort tooling.
-* **Gameplay Architecture & Jams:** Tight gameplay loops, custom shaders, and responsive character controllers.
 
 ---
 
 ### 🎮 Featured Projects
 
-| Project | Status | Tech / Focus | Link |
-| :--- | :--- | :--- | :--- |
-| **Ipse** | Jammed | 1st Place ITI Game Jam 2026 • Narrative & Atmosphere | [itch.io](https://youstinamitsho.itch.io/ipse) |
-| **LEGO Legends** | Shipped | First-person narrative quest & Atmospheric storytelling | [itch.io](https://youstinamitsho.itch.io/lego-legands) |
-| **Kemet** | Shipped | Two-Agent DRL Adaptive Systems | [Details](https://youstinamitsho.github.io/Portfolio/game.html?slug=kemet) |
-| **Before 3:00 am** | Jammed | GMTK 2026 • Tense survival game | [itch.io](https://dianarehan.itch.io/before-3-am) |
-| **Tankers** | Shipped | Multiplayer Netcode, 20 Concurrent Players | [Repository](https://github.com/YoustinaMitsho/Tankers) |
-
-<br/>
+| Project | What I did | Link |
+| :--- | :--- | :--- |
+| **Granny Noel** | Team quest game, playable in browser | [Play](https://dianarehan.itch.io/granny-noel) |
+| **Kemet** | Two-agent deep RL AI Director (graduation project) | [Code](https://github.com/Abdallah-Sherif/Kemet) |
+| **IPSE** 🏆 | 1st place jam game: movement, interaction, platform puzzle | [Play](https://youstinamitsho.itch.io/ipse) |
+| **Tankers** | Online multiplayer with Netcode and Relay, extended from a course | [Code](https://github.com/YoustinaMitsho/Tankers) |
+| **C++ Physics Engine** | Vector math, rigid bodies, fixed time step (course project) | [Code](https://github.com/YoustinaMitsho/CustomPhysicsEngine) |
+| **Before 3:00 AM** | Stalker AI and phone interaction system | [Play](https://dianarehan.itch.io/before-3-am) |
+| **LEGO Legends** | Lip-sync and URP post-processing (fan project) | [Play](https://youstinamitsho.itch.io/lego-legands) |
 
 <div align="center">
   <sub>✨ Explore the full interactive catalog on <a href="https://youstinamitsho.github.io/Portfolio/"><b>Youstina.dev</b></a></sub>
